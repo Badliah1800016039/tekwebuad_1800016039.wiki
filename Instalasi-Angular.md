@@ -14,7 +14,8 @@ langkah-langkah pengerjaan tugas.
 10. cek file index.html pada notepadd++/sublime
 11. kemudian buat file halaman-utama.html
 12. save file halama-nutama.html pada folder tekweb1800016039
+13. Berikut hasil running dari file halaman-utama.html
     ![3](https://user-images.githubusercontent.com/62325591/77324335-2dffcb00-6d49-11ea-9648-11ce34cdd13d.png)
-13. Kirim project yang sudah dibuat melalui github
+14. Kirim project yang sudah dibuat melalui github
 
 
