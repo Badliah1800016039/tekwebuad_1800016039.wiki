@@ -13,6 +13,7 @@ langkah-langkah pengerjaan tugas.
 9. Setelah itu, cek folder project yang sudah dibuat tadi di localdisk C (folder: tekweb1800016039)
 10. cek file index.html pada notepadd++/sublime
 11. kemudian buat file halaman-utama.html
+    ![4](https://user-images.githubusercontent.com/62325591/77327176-7620ec80-6d4d-11ea-827f-d363394fed08.png)
 12. save file halama-nutama.html pada folder tekweb1800016039
 13. Berikut hasil running dari file halaman-utama.html
     ![3](https://user-images.githubusercontent.com/62325591/77324335-2dffcb00-6d49-11ea-9648-11ce34cdd13d.png)
